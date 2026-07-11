@@ -6,6 +6,7 @@ A tiny TypeScript utility playground used for testing CodeRabbit reviews.
 
 - `src/string-utils.ts` — string helpers (`capitalize`, `slugify`)
 - `src/math-utils.ts` — numeric helpers (`sum`, `average`)
+- `src/format.ts` — formatting helpers (`formatCurrency`)
 
 ## Scripts
 
