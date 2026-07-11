@@ -1,0 +1,13 @@
+{
+  "name": "dummy",
+  "version": "0.1.0",
+  "description": "A tiny TypeScript utility playground used for testing CodeRabbit reviews.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT"
+}
